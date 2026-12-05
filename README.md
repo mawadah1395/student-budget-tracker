@@ -3,6 +3,8 @@
 A small web app for tracking monthly expenses on a student budget, built with Python and Flask.
 Shows what you have spent this month, what is left, and where the money went.
 
+**Live demo:** https://mawadah1395.pythonanywhere.com
+
 ![Dashboard](screenshot.png)
 
 ## What it does
